@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Orange Juice",
+    "price": 3.20,
+    "description": "Zesty oranges—bright flavor, fresh-squeezed style.",
+    "ingredients": ["Oranges", "Mint", "Ice"],
+    "img": "/9.png",
+    "imageKey": "orange-juice",
+    "isDoubleDeal": false
+  },
+  {
+    "id": 2,
+    "name": "Pineapple Juice",
+    "price": 3.20,
+    "description": "Tropical sweetness with a tangy finish.",
+    "ingredients": ["Pineapple", "Lime", "Natural Syrup"],
+    "img": "/13.png",
+    "imageKey": "orange-juice",
+    "isDoubleDeal": false
+  },
+  {
+    "id": 3,
+    "name": "Papaya Juice",
+    "price": 3.20,
+    "description": "A smooth, vitamin-rich tropical treat.",
+    "ingredients": ["Papaya", "Honey", "Ice"],
+    "img": "/22.png",
+    "imageKey": "papaya-juice",
+    "isDoubleDeal": true
+  }
+]

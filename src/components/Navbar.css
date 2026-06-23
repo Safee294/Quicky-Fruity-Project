@@ -1,0 +1,121 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 60px 20px;
+  background-color: transparent;
+  position: relative;
+  z-index: 100;
+  width: 100%;
+}
+
+.logo {
+  font-family: 'Fredoka One', 'Nunito', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #e05a3a;
+  line-height: 0.9;
+  letter-spacing: -1px;
+  text-transform: lowercase;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  font-weight: 800;
+  color: #222;
+  font-size: 0.95rem;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.nav-links li:hover {
+  color: #e05a3a;
+}
+
+.nav-links .active {
+  color: #111;
+}
+
+.nav-cart-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.cart-icon-btn {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  position: relative;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.cart-icon-btn:hover {
+  transform: scale(1.15);
+}
+
+.cart-emoji {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.cart-count {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  background: #e05a3a;
+  color: white;
+  border-radius: 50%;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  font-size: 0.65rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #f5f0e0;
+}
+
+.clear-cart-btn {
+  background: transparent;
+  border: 1.5px solid #e05a3a;
+  color: #e05a3a;
+  padding: 6px 14px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Nunito', sans-serif;
+}
+
+.clear-cart-btn:hover {
+  background: #e05a3a;
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(224, 90, 58, 0.15);
+}
+
+.clear-cart-btn:active {
+  transform: translateY(0);
+}
